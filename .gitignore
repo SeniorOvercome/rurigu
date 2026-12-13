@@ -1,0 +1,33 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+
+# Local data cache (provider responses) and secrets
+backend/.cache/
+.env
+
+# Node
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# OS / editor
+.DS_Store
+.vscode/*
+!.vscode/settings.json
+.idea/
+e2e/screenshots/
+.vercel
+.env*
+
+# Agent instructions and internal working notes (kept local)
+AGENTS.md
+CLAUDE.md
+CLAUDE.local.md
+.claude/

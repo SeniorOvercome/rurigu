@@ -1,0 +1,16 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# Send only what the image needs.
+.git
+.github
+.env
+**/node_modules
+**/.venv
+**/.cache
+**/dist
+**/__pycache__
+**/.pytest_cache
+**/.ruff_cache
+**/*.egg-info
+backend/tests
+e2e
+docs
